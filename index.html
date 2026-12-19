@@ -158,58 +158,64 @@
                 </div>
             </section>
     </main>
-    <footer class="bg-[#FF8938] bg-opacity-20">
-        <!-- top-row -->
-         <div>
-            <img src="images/cup.png" alt="cup" width="62" height="65">
-            <div>
-                <p>Ready to get started?</p>
-                <button>Get Started</button>
-            </div>
-         </div>
-        <!-- middle-row -->
-         <div>
-            <h4>Quick Links</h4>
-            <ul>
-                <li><a href="">Home</a></li>
-                <li><a href="">About Us</a></li>
-                <li><a href="">Insurance</a></li>
-                <li><a href="">Privacy Policy</a></li>
-            </ul>
-         </div>
-         <div>
-            <h4>Our Service</h4>
-            <ul>
-                <li><a href="">Life Insurance</a></li>
-                <li><a href="">Car Insurance</a></li>
-                <li><a href="">Health Insurance</a></li>
-                <li><a href="">House Insurance</a></li>
-            </ul>
-         </div>
-         <div>
-            <h4>Help</h4>
-            <ul>
-                <li><a href="">FAQs</a></li>
-                <li><a href="">Contact Us</a></li>
-            </ul>
-         </div>
-         <div>
-            <h3>Subscribe to our newsletter</h3>
-            <div>
-                <div>
-                    <label for="email"></label>
-                    <input type="email" name="email" id="email" placeholder="Email address">
+    <footer class="bg-gradient-to-r to-[#FF0000]/10 from-[#FF8938]/10">
+        <div class="max-w-6xl mx-auto py-32 p-4">
+            <!-- top-row -->
+             <div class="flex flex-col md:flex-row justify-between mb-24 items-center gap-10">
+                <img src="images/cup.png" alt="cup" width="62" height="65">
+                <div class="flex flex-col md:flex-row items-center justify-start">
+                    <p class="font-medium text-xl leading-10 text-[#494949]">Ready to get started?</p>
+                    <button class="bg-gradient-to-r from-[#FF8938] to-[#FF0000] text-white font-bold text-xl py-4 px-5 rounded-lg m-10">Get Started</button>
                 </div>
-                <button><img src="images/arrow.png" alt="arrow" width="18" height="17"></button>
-            </div>
-            <div>
-                <i class="fa-brands fa-facebook-f"></i>
-                <i class="fa-brands fa-twitter"></i>
-                <i class="fa-brands fa-instagram"></i>
-            </div>
+             </div>
+             <!-- middle-row -->
+              <div class="mb-14 grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 text-center md:text-left gap-10">
+                  <div>
+                     <h4 class="font-semibold text-xl mb-5">Quick Links</h4>
+                     <ul class="text-[#494949] space-y-4">
+                         <li><a href="">Home</a></li>
+                         <li><a href="">About Us</a></li>
+                         <li><a href="">Insurance</a></li>
+                         <li><a href="">Privacy Policy</a></li>
+                     </ul>
+                  </div>
+                  <div>
+                     <h4 class="font-semibold text-xl mb-5">Our Service</h4>
+                     <ul class="text-[#494949] space-y-4">
+                         <li><a href="">Life Insurance</a></li>
+                         <li><a href="">Car Insurance</a></li>
+                         <li><a href="">Health Insurance</a></li>
+                         <li><a href="">House Insurance</a></li>
+                     </ul>
+                  </div>
+                  <div>
+                     <h4 class="font-semibold text-xl mb-5">Help</h4>
+                     <ul class="text-[#494949] space-y-4">
+                         <li><a href="">FAQs</a></li>
+                         <li><a href="">Contact Us</a></li>
+                     </ul>
+                  </div>
+                  <div>
+                     <h3 class="font-semibold text-2xl leading-10 mb-10">Subscribe to our newsletter</h3>
+                     <div class="flex justify-center mb-12 items-start">
+                         <div class="border-b border-[#494949]">
+                             <label for="email" class="text-sm text-[#494949]">Email address</label>
+                             <input type="email" name="email" id="email" class="w-full">
+                         </div>
+                         <button class="bg-gradient-to-r from-[#FF8938] to-[#FF0000] rounded-full p-3">
+                            <img src="images/arrow.png" alt="arrow" width="18" height="17" class="rotate-45">
+                        </button>
+                     </div>
+                     <div class="space-x-6">
+                         <i class="fa-brands fa-facebook-f"></i>
+                         <i class="fa-brands fa-twitter"></i>
+                         <i class="fa-brands fa-instagram"></i>
+                     </div>
+                 </div>
+              </div>
+             <!-- bottom-row -->
+              <p class="font-medium text-[#494949] text-center">&copy; 2026 UIDesign.to - All rights reserved.</p>
         </div>
-        <!-- bottom-row -->
-         <p><small>&copy; 2026 UIDesign.to - All rights reserved.</small></p>
     </footer>
 </body>
 </html>
